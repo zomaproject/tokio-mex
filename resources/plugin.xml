@@ -1,0 +1,29 @@
+<idea-plugin>
+  <id>com.zomaproject.tokiomex</id>
+  <name>Tokio Mex</name>
+  <version>@VERSION@</version>
+  <vendor url="https://github.com/zomaproject">zomaproject</vendor>
+  <idea-version since-build="253"/>
+  <depends>com.intellij.modules.platform</depends>
+
+  <description><![CDATA[
+    <p>A dark theme with careful, language-aware syntax highlighting, inspired by the night colors of Tokyo.</p>
+    <ul>
+      <li>The explorer, editor and tabs share one background, so your code is the only thing that stands out.</li>
+      <li>Variables, parameters, properties, methods and types each have their own look, and it is the same look
+        in every language.</li>
+      <li>Dedicated colors for C#, TypeScript, JavaScript, Rust, SQL, Python, Go, HTML, CSS, JSON and YAML.</li>
+      <li>Contains no code: only colors, so nothing runs in the background.</li>
+    </ul>
+    <p>To enable it, open <b>Settings | Appearance &amp; Behavior | Appearance</b> and choose <b>Tokio Mex</b>.</p>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <p><b>1.0.0</b>: first release.</p>
+  ]]></change-notes>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <!-- Never change this id: installed IDEs remember the selected theme by it. -->
+    <themeProvider id="com.zomaproject.tokiomex.dark" path="/themes/TokioMex.theme.json" targetUi="islands"/>
+  </extensions>
+</idea-plugin>
